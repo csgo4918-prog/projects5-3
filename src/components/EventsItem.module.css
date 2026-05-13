@@ -1,0 +1,38 @@
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.imageWrapper {
+  background: white;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.date {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 20px;
+  color: #e62e2e;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.description {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.4;
+}
